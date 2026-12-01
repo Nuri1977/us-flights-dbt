@@ -7,3 +7,12 @@ us_flights:
         /home/learner/rosetta-dbt-studio-projects/us_flights/us_flights_dev.duckdb
       schema: main
       threads: 4
+    prod:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: dbt_user
+      password: "{{ env_var('DBT_PG_PASSWORD') }}"
+      dbname: us_flights
+      schema: analytics
+      threads: 4

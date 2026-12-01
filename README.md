@@ -22,3 +22,6 @@ January 2023 to November 2024. The data never goes into git; scripts download it
 - **Lesson 3 · profiles.yml and a DuckDB project**: the `us_flights` project as Rosetta DBT Studio creates it, with
   the DuckDB connection `us_flights_dev`. Studio writes `profiles.yml` into the project folder with an absolute
   path; yours will show your own projects folder.
+- **Lesson 4 · Environments: Postgres as prod**: a `prod` target on Postgres (database `us_flights`, schema
+  `analytics`). Create the user and database with `setup/postgres.sql`, copy `.env.example` to `.env`, then
+  `dbt debug --target prod`.
