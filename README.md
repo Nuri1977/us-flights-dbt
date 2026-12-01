@@ -18,3 +18,4 @@ January 2023 to November 2024. The data never goes into git; scripts download it
 
 - **Lesson 0 · Introduction**: the course, the data and the tools. No code yet.
 - **Lesson 1 · What is dbt**: dbt v1 and v2, ELT, and what dbt does for you. No code yet.
+- **Lesson 2 · Install dbt and Rosetta DBT Studio**: Studio's setup, the two adapters, Postgres. See `setup/INSTALL.md`.
